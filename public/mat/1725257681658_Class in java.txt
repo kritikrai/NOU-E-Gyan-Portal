@@ -1,0 +1,32 @@
+Class in java:-
+-------------
+  
+Class:-
+-------
+        Class is blueprint of object.The class is the collection of variable and methods.class is created by using class keyword followed by classname.The body of class is enclosed within 
+         braces.
+Syntax:-
+--------
+         class classname
+         {
+         //variable & methods
+         }
+ 
+ Program:-
+-----------
+            class MyClass
+            {
+            public void sayHello(String name) 
+            {
+            Syatem.out.println("hello"+name);
+            }
+            }
+            class ClassDemo1
+            {
+            public static void main(String[] args)
+            {
+            MyClass m=new MyClass();
+            m.sayHello("Kritik");
+            }
+            }
+           

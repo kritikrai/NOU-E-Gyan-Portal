@@ -1,0 +1,37 @@
+Method in java:-
+---------------
+                Method is block of code which perform specific task.
+
+Adavntages of method:-
+---------------------- 
+                       if you have a bloc of codewhich is required at different location of program then you can create a method of that 
+                       \code and call it from desired locations by using method you can avoid to write same code over and over.
+
+How to create method in java:-
+------------------------------
+                        in java you can create method inside class and outside of main method.
+
+ Syntax:-
+---------
+              <modifier><return type >methodname(parameter)
+              { 
+              //code
+              }
+ 
+E.g.:-
+-------
+            public int add(int x int y)
+             {
+             return(x+y);
+             }
+
+Type of methods in java:-
+--------------------------
+                    1.Static method:-
+                      -----------------
+                                       static methods are created  by using static modifier.
+                                       there is no need of object to call static method.
+
+                    2.Non static method:-
+                    ----------------------
+                                         non static methods are created without using static modifier. non static method are called by using object.

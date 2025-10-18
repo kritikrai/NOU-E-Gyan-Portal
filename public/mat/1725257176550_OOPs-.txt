@@ -1,0 +1,31 @@
+OOPs:-
+------
+       OOPs is  stands for object oriented programming system.  It is a machenism of software development.
+      OOps has four pillers:-
+     ------------------------
+       1.Abstraction
+       2.Encapsulation
+       3.Inheritence
+       4.Polymorphism.
+
+ Abstraction:-
+---------------
+               Abstraction is a method to show essential functionality and hide internal functionality of an object.
+
+Encapsulation:-
+---------------
+               Encapsulation is a machanism to wrap properties and functionalities in a single unit that single unit is called object.
+               Object:-
+              ----------
+                       object is a real world entity whivh has its properties and functionalities.
+                  
+Inheritence:-
+--------------
+              Inheritence is a feature of object oriented programming. in inheritance you can create you can create new product by using existing product.
+
+Polymorphism:-
+---------------
+                The term polymorphism means one thing many forms.
+               
+        
+   Any programming language which follows these four concepts known as object oriented programming language.
